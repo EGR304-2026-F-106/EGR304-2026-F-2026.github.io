@@ -22,7 +22,10 @@ Team 106 "HeatSmith" and its eponymous product the HeatSmith device are both ded
 ## Project Images
 **Malik Johnson - Motor & Peripheral/Debug Buttons**
 <img src="https://raw.githubusercontent.com/EGR304-2026-F-106/EGR304-2026-F-2026.github.io/refs/heads/main/docs/image/mySetupPics.jpg"></img>
-
+**Damio Garcia - sensors**
+<img width="3000" height="4000" alt="20261202_153950" src="https://github.com/user-attachments/assets/3e7194ee-8814-491f-9448-71a89898c0d1" />
+<img width="3000" height="4000" alt="20261202_141010" src="https://github.com/user-attachments/assets/505df553-cd4a-4133-bc78-ceb76d17ed76" />
+<img width="3000" height="4000" alt="20261202_141456" src="https://github.com/user-attachments/assets/d9de9165-1869-4352-a568-0482106d25f0" />
 
 ## Team Members Datasheet links
 
