@@ -17,7 +17,11 @@ Zane Reynolds<br>
 </center>
 
 ## Team Introduction
-Team 106 "HeatSmith" and its eponymous product the HeatSmith device are both dedicated to improving their users' awareness of their environment in relation to their own health via serving as their personal weather bulletin. Given that the limited manpower at our disposal prohibits projects that are too labor intensive, we decided to go with a fairly simple proposal, aiming for quality of components rather than quantity. The two primary mechanisms involved in the operation of the HeatSmith device - the DHT sensing and OLED/Software parts - are delegated to Damio Garcia and Malik Johnson (in order) with regard to previous project experience.
+Team 106 "HeatSmith" and its eponymous product the HeatSmith device are both dedicated to improving their users' awareness of their environment in relation to their own health via serving as their personal weather bulletin. Given that the limited manpower at our disposal prohibits projects that are too labor intensive, we decided to go with a fairly simple proposal, aiming for quality of components rather than quantity. The two primary mechanisms involved in the operation of the HeatSmith device - the DHT sensing and Motor/Software parts - are delegated to Damio Garcia and Malik Johnson (in order) with regard to previous project experience.
+
+## Project Images
+**Malik Johnson - Motor & Peripheral/Debug Buttons**
+<img src="https://raw.githubusercontent.com/EGR304-2026-F-106/EGR304-2026-F-2026.github.io/refs/heads/main/docs/image/mySetupPics.jpg"></img>
 
 
 ## Team Members Datasheet links
